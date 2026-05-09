@@ -1,0 +1,5 @@
+{
+  "name": "symlink-test",
+  "version": "0.0.1",
+  "description": "Tests whether plugin install pipelines preserve a relative symlink whose target is inside the plugin's own dir tree."
+}
